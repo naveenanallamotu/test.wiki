@@ -6,7 +6,7 @@ This is personal assistant it contains the following thing
 6)Extract the name of the user and then save it as editor level.Code snippet:
 Following are the images of the application
 ![](https://github.com/naveenanallamotu/test/blob/master/InClass6_11/Documentation/1.jpeg)
-[[https://github.com/naveenanallamotu/test/blob/master/InClass6_11/Documentation/2.jpeg]]
-[[https://github.com/naveenanallamotu/test/blob/master/InClass6_11/Documentation/3.jpeg]]
-[[https://github.com/naveenanallamotu/test/blob/master/InClass6_11/Documentation/4.jpeg]]
-[[https://github.com/naveenanallamotu/test/blob/master/InClass6_11/Documentation/5.jpeg]]
+![](https://github.com/naveenanallamotu/test/blob/master/InClass6_11/Documentation/2.jpeg)
+![](https://github.com/naveenanallamotu/test/blob/master/InClass6_11/Documentation/3.jpeg)
+![](https://github.com/naveenanallamotu/test/blob/master/InClass6_11/Documentation/4.jpeg)
+![](https://github.com/naveenanallamotu/test/blob/master/InClass6_11/Documentation/5.jpeg)
